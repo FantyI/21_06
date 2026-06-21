@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Фундаментъ — Ваш дом. Ваши правила.</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <a href="#" class="logo">
+          <span class="logo__icon">
+            <img src="images/logo.png" alt="Фундаментъ" />
+          </span>
+          <span class="logo__text">Фундаментъ</span>
+        </a>
+
+        <nav class="nav">
+          <a href="#" class="nav__link">Работы и материалы</a>
+          <a href="#" class="nav__link">Новости</a>
+          <a href="#" class="nav__link">Услуги</a>
+          <a href="#" class="nav__link">Техника</a>
+          <a href="#" class="nav__link">Документация</a>
+        </nav>
+
+        <a href="#form" class="btn btn--dark header__cta"
+          >Подберите дом под себя</a
+        >
+
+        <button
+          class="nav-toggle"
+          aria-label="Открыть меню"
+          onclick="document.body.classList.toggle('nav-open')"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <h1 class="hero__title">Фундаментъ</h1>
+          <p class="hero__subtitle">Ваш дом. Ваши правила.</p>
+          <div class="hero__buttons">
+            <a href="#form" class="btn btn--dark">Рассчитать забор и дом</a>
+            <a href="#" class="btn btn--outline">Смотреть проекты</a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <img src="images/hero.png" alt="Деревянный дом с синей крышей" />
+        </div>
+      </div>
+    </section>
+
+    <section class="types">
+      <div class="container">
+        <h2 class="section-title">Виды малой жилищной застройки</h2>
+        <div class="types__grid">
+          <div class="types__tabs">
+            <button class="tab tab--active">Садовые беседки</button>
+            <button class="tab">Гостевые дома (каркасные)</button>
+            <button class="tab">Бани и комплексы с купелью</button>
+            <button class="tab">Хозяйственные блоки (гаражи, сараи)</button>
+          </div>
+          <div class="types__media">
+            <img src="images/Rectangle 79.png" alt="Садовая беседка" />
+            <div class="types__overlay">
+              <p class="types__overlay-title">
+                Открытые и закрытые конструкции из клеёного бруса или металла.
+              </p>
+              <p class="types__overlay-text">
+                Включает фундамент, кровлю, монтаж мангала и остекление (по
+                желанию). Срок возведения — от 5 дней.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="apply" id="form">
+      <div class="container">
+        <h2 class="section-title apply__title">
+          Хотите что бы у вас было также? Подайте заявку и мы с вами свяжимся
+        </h2>
+        <div class="apply__grid">
+          <div class="apply__image">
+            <img
+              src="images/Rectangle 84.png"
+              alt="Современный деревянный дом"
+            />
+          </div>
+          <form class="form">
+            <div class="form__row form__row--two">
+              <div class="select-wrap">
+                <select class="form__field">
+                  <option value="" disabled selected>
+                    Вид малой застройки
+                  </option>
+                  <option>Садовые беседки</option>
+                  <option>Гостевые дома (каркасные)</option>
+                  <option>Бани и комплексы с купелью</option>
+                  <option>Хозяйственные блоки (гаражи, сараи)</option>
+                </select>
+              </div>
+              <input
+                type="text"
+                class="form__field"
+                placeholder="Размеры застройки"
+              />
+            </div>
+            <input
+              type="text"
+              class="form__field"
+              placeholder="Адрес предполагаемой застройки"
+            />
+            <input type="text" class="form__field" placeholder="Ваше ФИО" />
+            <input type="tel" class="form__field" placeholder="Ваш телефон" />
+            <label class="form__check">
+              <input type="checkbox" />
+              <span>Я согласен на обработку персональных данных.</span>
+            </label>
+            <button type="submit" class="btn btn--submit">
+              Отправить заявку
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <div class="container">
+        <h2 class="section-title">Отзывы</h2>
+        <p class="reviews__subtitle">Обратная связь от предыдущих заказчиков</p>
+      </div>
+      <div class="reviews__track-wrap">
+        <div class="container">
+          <div class="reviews__track">
+            <article class="review-card">
+              <div class="review-card__media">
+                <img
+                  src="images/Rectangle 2 (1).png"
+                  alt="Беседка с мангалом"
+                />
+                <span class="play-btn"></span>
+              </div>
+              <p class="review-card__text">
+                Заказали беседку с мангалом в июне. Сделали все четко по срокам
+                — за 6 дней. Материалы привезли накануне, площадку подготовили
+                чисто. Понравилось, что прораб каждый день присылал фото в
+                WhatsApp. Результатом довольны, гости теперь только на улице
+                сидят.
+              </p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__media">
+                <img src="images/Rectangle 2 (2).png" alt="Баня из бруса" />
+                <span class="play-btn"></span>
+              </div>
+              <p class="review-card__text">
+                Делали баню из бруса с террасой. Ребята молодцы — не пили, не
+                курили на участке, отработали чисто. Отдельно спасибо за совет
+                по печи — поставили финскую, парилка теперь шикарная.
+                Обязательно закажу у них же бытовку для инструмента.
+              </p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__media">
+                <img src="images/Rectangle 2 (3).png" alt="Дом для родителей" />
+                <span class="play-btn"></span>
+              </div>
+              <p class="review-card__text">
+                Строили дом для родителей на сложном участке. Прораб присылал
+                видео с замерами влажности и тепловизором — видели каждый этап
+                удалённо. Сдали на 2 дня раньше. Зимой держит +22 при
+                минимальных затратах на отопление. Рекомендуем!
+              </p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__media">
+                <img
+                  src="images/Rectangle 2 (4).png"
+                  alt="Навес с зоной отдыха"
+                />
+                <span class="play-btn"></span>
+              </div>
+              <p class="review-card__text">
+                Из простого навеса превратили в беседку с раздвижными окнами в
+                горкой в едином стиле. Учли все диммеры, крючки для фартуков и
+                отдыхаем. Спасибо за индивидуальный подход к проекту и
+                аккуратную работу.
+              </p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-card__media">
+                <img
+                  src="images/Rectangle 2 (3).png"
+                  alt="Каркасный дом под ключ"
+                />
+                <span class="play-btn"></span>
+              </div>
+              <p class="review-card__text">
+                Построили каркасный дом под ключ за один сезон. Сметы не
+                менялись ни разу, всё прозрачно по каждому этапу. Особенно
+                порадовало качество отделки и чистая уборка после сдачи. Уже
+                рекомендовали соседям — обращайтесь, не пожалеете.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">
+          <div class="footer__logo">Фундаментъ</div>
+          <p class="footer__tagline">Ваш дом. Ваши правила.</p>
+        </div>
+        <nav class="footer__nav">
+          <span class="footer__nav-title">Навигация</span>
+          <a href="#">Работы и материалы</a>
+          <a href="#">Новости</a>
+          <a href="#">Услуги</a>
+          <a href="#">Техника</a>
+          <a href="#">Документация</a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <div class="container">
+          <p>© 2026 «Фундаментъ». Строим частные дома и бани по РФ.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
